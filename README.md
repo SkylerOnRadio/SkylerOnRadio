@@ -50,4 +50,6 @@ Currently working my way ![through ray tracing](https://github.com/SkylerOnRadio
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SkylerOnRadio&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
+![GitHub metrics](https://raw.githubusercontent.com/SkylerOnRadio/SkylerOnRadio/main/github-metrics.svg)
+
 </div>
